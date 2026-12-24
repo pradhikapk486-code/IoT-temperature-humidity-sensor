@@ -1,0 +1,171 @@
+/* ---------- BASIC PAGE ---------- */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #222;
+}
+
+
+/* ---------- HEADER ---------- */
+
+header {
+    background-color: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+
+/* ---------- MAIN LAYOUT ---------- */
+
+main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.dashboard-content {
+    flex: 1;
+}
+
+
+/* ---------- SENSOR CARDS ---------- */
+
+.sensor-card {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card h2 {
+    margin-top: 0;
+}
+
+.card h1 {
+    font-size: 32px;
+}
+
+
+/* ---------- GRAPH SECTION ---------- */
+
+.graph-section {
+    background-color: white;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.graph-placeholder {
+    height: 300px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f6f8;
+    border-radius: 8px;
+    margin: 15px 0;
+    color: #777;
+}
+
+
+/* ---------- TABLE ---------- */
+
+.table-section {
+    background-color: white;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #f4f6f8;
+}
+
+
+/* ---------- ALERTS ---------- */
+
+.alerts {
+    width: 250px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.alerts h2 {
+    margin-top: 0;
+}
+
+.alerts ul {
+    padding-left: 20px;
+}
+
+.alerts li {
+    margin-bottom: 15px;
+}
+
+
+/* ---------- BUTTON AND SELECT ---------- */
+
+select,
+button {
+    padding: 10px 15px;
+    margin-top: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background-color: #1f2937;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #374151;
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 800px) {
+
+    main {
+        flex-direction: column;
+    }
+
+    .sensor-card {
+        flex-direction: column;
+    }
+
+    .alerts {
+        width: auto;
+    }
+}

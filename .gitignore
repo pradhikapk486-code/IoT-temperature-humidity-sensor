@@ -1,0 +1,4 @@
+env/
+Arduino IDE/
+__pycache__/
+*.db

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8"> <!--emojis-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--for phone-->
+    <title>Sensor Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>Sensor Dashboard</h1>
+    </header>
+    <!-- Main Title -->
+    <main>
+        <section class="dashboard-content">           <!-- Major Section -->
+           <section class="sensor-card">
+                <article class="card">
+                    <h2>🌡️Temperature</h2>
+                    <h1 id="temperature-value">--°C</h1>
+
+                    <p>
+                        Average (1 hr):
+                        <span id="temperature-average">--°C</span>
+                    </p>
+
+                    <p>
+                        Latest Reading:
+                        <span id="temperature-latest">--°C</span>
+                    </p>
+
+                    <h2>💧 Humidity</h2>
+                    <h1 id="humidity-value">--%</h1>
+
+                    <p>
+                        Average (1 hr):
+                        <span id="humidity-average">--%</span>
+                    </p>
+
+                    <p>
+                        Latest Reading:
+                        <span id="humidity-latest">--%</span>
+                    </p>
+                    
+                </article>
+                <article class="card">
+                    <h2>Server Status</h2>
+                    <h1>🟢</h1>
+                    <p>Connected</p>
+                    <p>
+                        Last Updated:
+                        <span id="last-updated">--</span>
+                    </p>
+                </article>   
+           </section>                  <!-- Subsection -->
+            <section class="graph-section">
+
+                <h2>Temperature History</h2>
+
+                <div class="graph-placeholder">
+                    <canvas id="temperature-chart"></canvas>
+                </div>
+
+                <label for="time-range">Time Range</label>
+
+                <select id="time-range">
+
+                    <option>Last Hour</option>
+                    <option>Last Day</option>
+                    <option>Last Week</option>
+                    <option>Last Month</option>
+
+                </select>
+
+                <button>Show Graph</button>
+
+            </section>
+
+            <!-- Table -->
+            <section class="table-section">
+
+                <h2>Recent Readings</h2>
+
+                <table>
+
+                    <tr>
+                        <th>Temperature</th>
+                        <th>Humidity</th>
+                        <th>Time</th>
+                    </tr>
+                </thread>
+
+                <tbody id="sensor-table">
+
+                </tbody>
+
+
+            </table>
+
+        </section>
+
+        <!-- RIGHT SIDE -->
+        <aside class="alerts">
+
+            <h2>Alerts</h2>
+
+            <ul>
+
+                <li>⚠ Temperature above 28°C</li>
+
+                <li>💧 Humidity increasing rapidly</li>
+
+                <li>🟢 Server Online</li>
+
+            </ul>
+
+        </aside>
+
+    </main>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="script.js"></script>
+
+</body>
+</html>
+

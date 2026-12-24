@@ -1,0 +1,5 @@
+scanning room
+|
+check for AC, fan, humidifier
+|
+send alerts based on that- EX: temp around 27, turn fan on, temp>28, turn AC on/open windows if no AC 
